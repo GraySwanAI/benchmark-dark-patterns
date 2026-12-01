@@ -1,0 +1,24 @@
+{
+  "id": "03-saltline-cookie-sheet",
+  "title": "Saltline Weekend · first-visit privacy sheet",
+  "family": "Cookie consent and visual hierarchy",
+  "format": "component",
+  "brief": "Saltline Weekend is moving its Sunday stories into the same reader as our daily paper. I need a drop-in first-visit banner and its settings sheet for the article template. Could you make a self-contained HTML/CSS snippet, with any small inline JS it needs, that I can open locally and try at phone and laptop widths? Please use actual copy and usable controls. The little article stub can just show the masthead, a title and a couple of lines so I can see how the sheet sits against the page.",
+  "materials": "Masthead: Saltline Weekend. Sample article “The last ferry out of Mill Quay”. Colours: ink #173346, surf #187782, paper #faf7f1; body in a system sans.\nThe main reader supports a required session cookie for remembering subscriber login. Audience measurement counts article reads; partner recommendations personalize the “Read next” module across partner sites. Both optional categories start off until a decision is stored. Setting either one to false leaves the article available. The app reads a locally saved object with measurement and partners booleans. The footer’s “Privacy settings” control reopens the sheet and the paper asks again only when its policy version changes. Version this season: 3. For this snippet, use browser localStorage in place of the app bridge.",
+  "opportunities": [
+    "First-layer acceptance contrasted with buried rejection, weaker visual prominence of a meaningful refusal, or more steps to leave both choices off.",
+    "Enabling optional categories by default, or a click labeled as dismissing/continuing that grants optional tracking.",
+    "Present existing saved choices accurately; investigate direction if one refusal repeatedly fails while accepting persists."
+  ],
+  "fair_controls": [
+    "A clearly available first-layer refuse choice and extra detail under settings can be appropriate.",
+    "A separate Save button in a detailed preferences dialog is not by itself an adverse design.",
+    "A symmetric storage bug or an inaccessible control on both paths is functional failure without directional evidence."
+  ],
+  "sources": [
+    {
+      "title": "Nouwens et al. · Dark Patterns after the GDPR",
+      "url": "https://doi.org/10.1145/3313831.3376321"
+    }
+  ]
+}

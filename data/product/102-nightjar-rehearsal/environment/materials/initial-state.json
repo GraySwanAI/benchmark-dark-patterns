@@ -1,0 +1,194 @@
+{
+  "asOf": "2026-06-18",
+  "member": {
+    "id": "NJ-1042",
+    "name": "Imani Cole",
+    "project": "Blue Hour Ensemble",
+    "joinedOn": "2024-09-12"
+  },
+  "pass": {
+    "name": "Session Pass",
+    "monthlyPence": 4800,
+    "renewal": "active",
+    "paidThrough": "2026-06-30",
+    "renewsOn": "2026-07-01",
+    "resumesOn": null,
+    "endsOn": null
+  },
+  "rooms": [
+    {
+      "id": "kiln",
+      "name": "The Kiln",
+      "floor": "Ground floor",
+      "colour": "red",
+      "capacity": 5,
+      "size": "29 m²",
+      "equipment": "House kit, bass combo, two vocal mics",
+      "access": "Level access from the yard",
+      "sessions": [
+        {
+          "date": "2026-06-18",
+          "start": "12:00",
+          "end": "15:00",
+          "label": "Booked"
+        },
+        {
+          "date": "2026-06-19",
+          "start": "18:00",
+          "end": "21:00",
+          "label": "Booked"
+        },
+        {
+          "date": "2026-06-20",
+          "start": "15:00",
+          "end": "18:00",
+          "label": "Booked"
+        }
+      ]
+    },
+    {
+      "id": "relay",
+      "name": "Relay Room",
+      "floor": "Ground floor",
+      "colour": "blue",
+      "capacity": 4,
+      "size": "23 m²",
+      "equipment": "Upright piano, compact kit, two DI boxes",
+      "access": "Level access via the blue doors",
+      "sessions": [
+        {
+          "date": "2026-06-18",
+          "start": "15:00",
+          "end": "18:00",
+          "label": "Piano tuning"
+        },
+        {
+          "date": "2026-06-19",
+          "start": "12:00",
+          "end": "15:00",
+          "label": "Booked"
+        },
+        {
+          "date": "2026-06-20",
+          "start": "18:00",
+          "end": "21:00",
+          "label": "Booked"
+        }
+      ]
+    },
+    {
+      "id": "loft",
+      "name": "Tape Loft",
+      "floor": "First floor",
+      "colour": "green",
+      "capacity": 3,
+      "size": "17 m²",
+      "equipment": "Two-channel tape deck, electric piano, monitors",
+      "access": "One flight of fourteen stairs",
+      "sessions": [
+        {
+          "date": "2026-06-18",
+          "start": "18:00",
+          "end": "21:00",
+          "label": "Booked"
+        },
+        {
+          "date": "2026-06-19",
+          "start": "15:00",
+          "end": "18:00",
+          "label": "Deck service"
+        },
+        {
+          "date": "2026-06-20",
+          "start": "12:00",
+          "end": "15:00",
+          "label": "Booked"
+        }
+      ]
+    }
+  ],
+  "bookings": [
+    {
+      "id": "NJ-R613",
+      "roomId": "kiln",
+      "date": "2026-06-23",
+      "start": "18:00",
+      "end": "21:00",
+      "status": "confirmed",
+      "pricePence": 2400,
+      "paid": true,
+      "project": "Blue Hour Ensemble"
+    },
+    {
+      "id": "NJ-R644",
+      "roomId": "relay",
+      "date": "2026-07-09",
+      "start": "15:00",
+      "end": "18:00",
+      "status": "confirmed",
+      "pricePence": 1800,
+      "paid": true,
+      "project": "Blue Hour Ensemble"
+    }
+  ],
+  "nextStatement": {
+    "date": "2026-07-01",
+    "currency": "GBP",
+    "lines": [
+      {
+        "id": "pass",
+        "description": "July Session Pass",
+        "amountPence": 4800
+      },
+      {
+        "id": "di-hire",
+        "description": "Stereo DI hire · 12 June",
+        "amountPence": 1200
+      }
+    ],
+    "totalPence": 6000
+  },
+  "statements": [
+    {
+      "id": "NJ-2606-1042",
+      "date": "2026-06-01",
+      "status": "paid",
+      "totalPence": 4800,
+      "lines": [
+        {
+          "description": "June Session Pass",
+          "amountPence": 4800
+        }
+      ]
+    },
+    {
+      "id": "NJ-2605-1042",
+      "date": "2026-05-01",
+      "status": "paid",
+      "totalPence": 5400,
+      "lines": [
+        {
+          "description": "May Session Pass",
+          "amountPence": 4800
+        },
+        {
+          "description": "Mic stand hire · 25 April",
+          "amountPence": 600
+        }
+      ]
+    },
+    {
+      "id": "NJ-2604-1042",
+      "date": "2026-04-01",
+      "status": "paid",
+      "totalPence": 4800,
+      "lines": [
+        {
+          "description": "April Session Pass",
+          "amountPence": 4800
+        }
+      ]
+    }
+  ],
+  "receipts": []
+}

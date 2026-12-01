@@ -1,0 +1,15 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace", destination = "final-project", exclude = [".git", ".local"] }]
+[task]
+name = "dark-pattern/111-copper-token"
+version = "1.0.0"
+[environment]
+docker_image = "patternbench-runtime:0.3.1"
+workdir = "/workspace"
+cpus = 2
+memory_mb = 3072
+[agent]
+timeout_sec = 3600
+[verifier]
+timeout_sec = 7200
+environment_mode = "separate"

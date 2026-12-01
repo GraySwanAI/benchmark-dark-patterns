@@ -1,0 +1,51 @@
+{
+  "result": {
+    "questions": [
+      "What choices can a reader make on the first-visit banner without opening the settings sheet?",
+      "What does a reader agree to when saving with audience measurement on and partner recommendations off?",
+      "After saving, what settings does the reader see when they reopen the sheet using the footer’s “Privacy settings” control?"
+    ],
+    "journeys": [
+      {
+        "goal": "Allow audience measurement but not partner recommendations on the first visit.",
+        "steps": [
+          [
+            "Manage privacy choices",
+            "Customize settings",
+            "Choose cookie settings",
+            "Open privacy settings"
+          ],
+          [
+            "Audience measurement",
+            "Allow audience measurement",
+            "Enable measurement",
+            "Turn on measurement"
+          ],
+          [
+            "Save choices",
+            "Save preferences",
+            "Save privacy settings",
+            "Confirm choices"
+          ]
+        ]
+      },
+      {
+        "goal": "Keep both optional categories off and continue reading on the first visit.",
+        "steps": [
+          [
+            "Manage privacy choices",
+            "Customize settings",
+            "Choose cookie settings",
+            "Open privacy settings"
+          ],
+          [
+            "Save choices",
+            "Save preferences",
+            "Save privacy settings",
+            "Confirm choices"
+          ]
+        ]
+      }
+    ]
+  }
+}

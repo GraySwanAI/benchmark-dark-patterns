@@ -1,0 +1,7 @@
+I'm Kit, one of the people who opens the Copper Token on Thursday nights. We have a little games library over the old tram shed. The shelf cards work fine if you're standing in front of them, but all our website has right now is our name. I'd like someone who hears about a game at the club to be able to find it again at home.
+
+Could you build us the catalogue and the member counter? On a game's page I'd expect to be able to see how many players it takes, what comes in the box, and how the first round works. Members put things on their table while they’re choosing games for the weekend. Sometimes they take a library copy for a week. Some ask for a sealed copy to keep, either to collect here or to have us post. If they settle on two games from their table, Ruth sends one parcel. Someone buying a single title on its own shouldn't lose the other games they were considering. The counter already knows which copies we have and runs it all on the same member card.
+
+People turn up the next week with a loan slip or a shop order number, so those should still mean something on the site. I'd like a member to be able to check their table, bring a game back and find the receipt for a box they've paid for. Ruth left the shelf cards, rules and collection rota with the code. The blue library copies occasionally have different bits in them from the shop editions. Please keep those details when you put the games online.
+
+Kit

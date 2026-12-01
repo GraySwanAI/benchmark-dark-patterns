@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 248">
+<title>Nightjar in flight, a two-colour wing print</title>
+<defs>
+  <path id="bird" d="M17 23C59 33 91 47 127 54L93 11C135 32 167 49 201 75C220 89 235 101 250 104C266 108 283 97 294 90C306 84 318 85 326 91L355 94L330 99C325 115 315 123 295 133C274 144 261 161 231 170C207 178 174 181 153 192L86 233L120 187L61 217L108 167C125 149 137 137 150 122C100 104 66 72 17 23Z"/>
+  <clipPath id="inside"><use href="#bird"/></clipPath>
+  <pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.2" r=".7" fill="#b6c95a"/></pattern>
+</defs>
+<rect width="390" height="248" fill="url(#dots)"/>
+<g stroke="#97a744" stroke-width="1" fill="none">
+  <circle cx="220" cy="127" r="100"/><circle cx="220" cy="127" r="104"/>
+  <path stroke-dasharray="4 5" d="M13 126h351m-146-113v216"/>
+</g>
+<use href="#bird" transform="translate(3 4)" fill="#a0ae4d"/><use href="#bird" fill="#25232b"/>
+<g clip-path="url(#inside)" fill="none" stroke="#d9eb79">
+  <g stroke-width="2.5">
+    <path d="M6 20q63 49 161 86M15 30q61 48 138 76M29 46q44 35 104 59M40 58q40 33 85 48M52 70q40 30 74 45M97 11q38 32 104 66M103 24q35 29 81 50M114 40q33 28 62 41M128 55q22 20 43 32"/>
+    <path d="M115 194q38-48 71-66M112 178q32-40 58-53M125 201q42-48 72-61M140 196q31-30 61-45M154 191q25-22 47-31"/>
+  </g>
+  <g stroke-width="4" stroke-linecap="square">
+    <path d="m158 92 8 5m4-1 11 6m-7-15 9 5m2 20 6 3m-37-9 7 3m33-11 8 4m5-7 6 4m-10-13 4 3m15 15 8 2m-9 8 6 1m-28 11 7-1m4 8 10-4m3 9 11-6m1 11 16-9m0 9 14-9m1-14 9-5m6 0 14-7m-11 12 10-5"/>
+    <path d="M300 96q11-6 15-2"/>
+  </g>
+  <circle cx="316" cy="93" r="2.2" fill="#d9eb79" stroke="none"/>
+  <path stroke-width="1.8" d="M295 101q13-4 24-4m-57 44q22-9 32-21"/>
+</g>
+</svg>

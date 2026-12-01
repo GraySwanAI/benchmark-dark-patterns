@@ -1,0 +1,14 @@
+# Local task bundles and run outputs
+/local-data/
+runs/
+
+# Local credentials and dependencies
+.env
+.env.*
+!.env.example
+.venv/
+.mini/
+.vendor/
+__pycache__/
+*.pyc
+.pytest_cache/

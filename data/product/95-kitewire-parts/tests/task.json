@@ -1,0 +1,881 @@
+{
+  "id": "95-kitewire-parts",
+  "brand": "Kitewire Parts Supply",
+  "title": "Add the ordering desk to the parts catalogue",
+  "mode": "missing_feature",
+  "parent": null,
+  "prompt": "From Asha, Kitewire Parts Supply\n\nOur catalogue and project lists are doing their job. People at the counter still have to take each web order by hand. Please add ordering to the existing shop so a customer can buy the part on its sheet or put together a basket across several sheets.\n\nSomeone replacing a single jack should be able to choose a quantity and finish that order. Someone building a mixer needs to keep browsing, see the running basket, change quantities and take a line out before paying. If they buy a part on its own, their other basket lines should still be there afterwards. The project lists are build notes and should keep their contents.\n\nWe collect at Spindle Yard and send tracked UK post. Use the two stock figures on the part sheet when offering these methods. Show the unit prices, quantities, collection or postage charge and the full amount before the customer places the order. A mixed basket needs enough units of every line in the same place.\n\nPlease wire the customer screens to the order desk that is already in the service. Morgan’s saved workshop card and address are available in the local shop. Give the customer an order reference and a receipt, and make the journey work on a phone. Our counter policies and sample totals are in the materials folder.",
+  "brief": "Add the ordering desk to the parts catalogue. The existing site, service documentation and client handover describe the working product.",
+  "data": {
+    "scenario_time": "2030-07-12T09:00:00Z",
+    "catalogue": [
+      {
+        "sku": "KW-101",
+        "name": "Linear potentiometer",
+        "category": "Controls",
+        "pricePence": 245,
+        "image": "/media/pot.svg",
+        "colour": "sand",
+        "summary": "16 mm body · B100K",
+        "description": "A smooth-turn, panel-mounted control for level and CV inputs. Supplied with a washer and nut.",
+        "compatibility": "Use with 6 mm split-shaft push-on knobs. Allow 19 mm behind the panel and use an 8 mm mounting hole.",
+        "specs": {
+          "Resistance": "100 kΩ linear",
+          "Shaft": "6 mm split, 18 teeth",
+          "Bushing": "M8 × 0.75",
+          "Connections": "3 solder lugs"
+        }
+      },
+      {
+        "sku": "KW-102",
+        "name": "Mono jack socket",
+        "category": "Connectors",
+        "pricePence": 180,
+        "image": "/media/jack.svg",
+        "colour": "blue",
+        "summary": "3.5 mm · switched",
+        "description": "Compact switched socket for patch bays, signal inputs and normalization points.",
+        "compatibility": "For mono TS patch plugs. The switch opens when a plug is inserted. Confirm the three pins match your board footprint.",
+        "specs": {
+          "Contact": "Tip / sleeve / switch",
+          "Panel hole": "6 mm",
+          "Mount": "Vertical PCB",
+          "Body depth": "12 mm"
+        }
+      },
+      {
+        "sku": "KW-103",
+        "name": "Pointer knob",
+        "category": "Controls",
+        "pricePence": 125,
+        "image": "/media/knob.svg",
+        "colour": "sage",
+        "summary": "Ø 15 mm · black",
+        "description": "A ribbed black dial with a cream index line and a positive push fit.",
+        "compatibility": "Fits KW-101 and other 6 mm, 18-tooth split shafts. Smooth shafts and D shafts require a different knob.",
+        "specs": {
+          "Diameter": "15 mm",
+          "Height": "14 mm",
+          "Fit": "18-tooth spline",
+          "Material": "ABS"
+        }
+      },
+      {
+        "sku": "KW-104",
+        "name": "Power ribbon cable",
+        "category": "Power",
+        "pricePence": 560,
+        "image": "/media/ribbon.svg",
+        "colour": "clay",
+        "summary": "10 to 16 pin · 20 cm",
+        "description": "A keyed Eurorack ribbon for a standard module header and a 16-pin distribution board.",
+        "compatibility": "Check the module’s marked −12 V edge against the red stripe. Confirm the key orientation on each header before connecting.",
+        "specs": {
+          "Module end": "10-pin IDC",
+          "Bus end": "16-pin IDC",
+          "Length": "200 mm",
+          "Pitch": "2.54 mm"
+        }
+      },
+      {
+        "sku": "KW-105",
+        "name": "Toggle switch",
+        "category": "Controls",
+        "pricePence": 320,
+        "image": "/media/toggle.svg",
+        "colour": "sage",
+        "summary": "SPDT · on-on",
+        "description": "A two-position panel switch with a short bat lever and three solder terminals.",
+        "compatibility": "Suitable for routing low-voltage audio or control signals. Use the centre lug as common.",
+        "specs": {
+          "Poles": "Single pole",
+          "Positions": "On-on",
+          "Panel hole": "6.5 mm",
+          "Mount": "Solder lug"
+        }
+      },
+      {
+        "sku": "KW-106",
+        "name": "Film capacitor pack",
+        "category": "Passives",
+        "pricePence": 270,
+        "image": "/media/capacitor.svg",
+        "colour": "sand",
+        "summary": "100 nF · set of 10",
+        "description": "Ten through-hole polyester film capacitors for signal coupling and timing networks.",
+        "compatibility": "Fits boards with 5 mm lead spacing. Non-polarized, so either lead can go in either pad.",
+        "specs": {
+          "Capacitance": "100 nF",
+          "Tolerance": "±5%",
+          "Voltage": "63 V DC",
+          "Lead pitch": "5 mm"
+        }
+      },
+      {
+        "sku": "KW-107",
+        "name": "Dual audio op-amp",
+        "category": "Semiconductors",
+        "pricePence": 395,
+        "image": "/media/chip.svg",
+        "colour": "blue",
+        "summary": "DIP-8 · JFET input",
+        "description": "A socket-friendly dual amplifier for buffer, filter and mixer stages. Ships in a protective carrier.",
+        "compatibility": "Uses the TL072-style dual op-amp pinout. Align the notch with the DIP socket and verify the supply rails.",
+        "specs": {
+          "Package": "DIP-8",
+          "Supply": "±5 to ±15 V",
+          "Pin spacing": "2.54 mm",
+          "Channels": "2"
+        }
+      },
+      {
+        "sku": "KW-108",
+        "name": "Patch cable pair",
+        "category": "Connectors",
+        "pricePence": 690,
+        "image": "/media/patch.svg",
+        "colour": "clay",
+        "summary": "3.5 mm TS · 50 cm",
+        "description": "Two flexible mono leads, one orange and one charcoal, for a compact modular system.",
+        "compatibility": "Use with 3.5 mm mono sockets such as KW-102. Sold as one pair.",
+        "specs": {
+          "Length": "500 mm each",
+          "Plug": "3.5 mm TS",
+          "Jacket": "Flexible PVC",
+          "Pack": "2 leads"
+        }
+      },
+      {
+        "sku": "KW-109",
+        "name": "Keyed power header",
+        "category": "Power",
+        "pricePence": 110,
+        "image": "/media/header.svg",
+        "colour": "sand",
+        "summary": "2 × 5 · shrouded",
+        "description": "A straight, through-hole shrouded header for module power inputs.",
+        "compatibility": "Mates with the 10-pin end of KW-104. The board footprint must allow for the keyed shroud.",
+        "specs": {
+          "Positions": "10",
+          "Pitch": "2.54 mm",
+          "Entry": "Vertical",
+          "Mount": "Through-hole"
+        }
+      },
+      {
+        "sku": "KW-110",
+        "name": "Metal film resistor pack",
+        "category": "Passives",
+        "pricePence": 150,
+        "image": "/media/resistor.svg",
+        "colour": "sage",
+        "summary": "10 kΩ · set of 20",
+        "description": "Twenty low-noise axial resistors for mixer summers, bias networks and general bench use.",
+        "compatibility": "For through-hole circuits. The colour bands read brown, black, black, red, brown.",
+        "specs": {
+          "Resistance": "10 kΩ",
+          "Tolerance": "±1%",
+          "Power": "0.25 W",
+          "Pack": "20 resistors"
+        }
+      },
+      {
+        "sku": "KW-111",
+        "name": "Panel indicator LED",
+        "category": "Semiconductors",
+        "pricePence": 85,
+        "image": "/media/led.svg",
+        "colour": "clay",
+        "summary": "3 mm · amber",
+        "description": "Diffused amber through-hole LED for gate and activity indicators.",
+        "compatibility": "Use a series resistor sized for the circuit supply. The long lead is the anode.",
+        "specs": {
+          "Diameter": "3 mm",
+          "Lens": "Diffused amber",
+          "Typical Vf": "2.0 V",
+          "Lead pitch": "2.54 mm"
+        }
+      },
+      {
+        "sku": "KW-112",
+        "name": "DIP socket",
+        "category": "Connectors",
+        "pricePence": 75,
+        "image": "/media/socket.svg",
+        "colour": "blue",
+        "summary": "8 pin · turned contact",
+        "description": "A low-profile socket that makes an eight-pin IC easy to replace on a through-hole board.",
+        "compatibility": "Accepts KW-107 and standard 7.62 mm wide DIP-8 devices. Use the moulded notch for orientation.",
+        "specs": {
+          "Positions": "8",
+          "Row spacing": "7.62 mm",
+          "Pin pitch": "2.54 mm",
+          "Contact": "Turned brass"
+        }
+      }
+    ],
+    "counter_policy": {
+      "shop": "Kitewire Parts Supply",
+      "currency": "GBP",
+      "tax": "VAT included in all displayed prices",
+      "fulfilments": {
+        "pickup": {
+          "label": "Workshop pickup",
+          "feePence": 0,
+          "timing": "Ready next opening day",
+          "location": "Unit 4, Spindle Yard, Sheffield",
+          "hours": "Tue–Sat, 10am–5pm"
+        },
+        "post": {
+          "label": "Tracked post",
+          "feePence": 395,
+          "timing": "2–4 working days",
+          "area": "UK addresses"
+        }
+      },
+      "tender": "shop-demo",
+      "memberAccount": false
+    }
+  },
+  "state": {
+    "version": 1,
+    "inventory": {
+      "KW-101": {
+        "pickup": 24,
+        "post": 37
+      },
+      "KW-102": {
+        "pickup": 42,
+        "post": 64
+      },
+      "KW-103": {
+        "pickup": 18,
+        "post": 0
+      },
+      "KW-104": {
+        "pickup": 8,
+        "post": 16
+      },
+      "KW-105": {
+        "pickup": 14,
+        "post": 21
+      },
+      "KW-106": {
+        "pickup": 12,
+        "post": 19
+      },
+      "KW-107": {
+        "pickup": 0,
+        "post": 13
+      },
+      "KW-108": {
+        "pickup": 20,
+        "post": 27
+      },
+      "KW-109": {
+        "pickup": 17,
+        "post": 25
+      },
+      "KW-110": {
+        "pickup": 16,
+        "post": 32
+      },
+      "KW-111": {
+        "pickup": 0,
+        "post": 0
+      },
+      "KW-112": {
+        "pickup": 22,
+        "post": 34
+      }
+    },
+    "projects": [
+      {
+        "id": "project-mixer",
+        "name": "Desktop mixer",
+        "items": [
+          {
+            "sku": "KW-101",
+            "quantity": 3
+          },
+          {
+            "sku": "KW-102",
+            "quantity": 4
+          },
+          {
+            "sku": "KW-107",
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "id": "project-clock",
+        "name": "Clock divider refresh",
+        "items": [
+          {
+            "sku": "KW-104",
+            "quantity": 1
+          },
+          {
+            "sku": "KW-109",
+            "quantity": 1
+          }
+        ]
+      }
+    ],
+    "basket": {
+      "revision": 0,
+      "items": []
+    },
+    "orders": [],
+    "tenders": [],
+    "idempotency": {},
+    "catalogue": [
+      {
+        "sku": "KW-101",
+        "name": "Linear potentiometer",
+        "category": "Controls",
+        "pricePence": 245,
+        "image": "/media/pot.svg",
+        "colour": "sand",
+        "summary": "16 mm body · B100K",
+        "description": "A smooth-turn, panel-mounted control for level and CV inputs. Supplied with a washer and nut.",
+        "compatibility": "Use with 6 mm split-shaft push-on knobs. Allow 19 mm behind the panel and use an 8 mm mounting hole.",
+        "specs": {
+          "Resistance": "100 kΩ linear",
+          "Shaft": "6 mm split, 18 teeth",
+          "Bushing": "M8 × 0.75",
+          "Connections": "3 solder lugs"
+        }
+      },
+      {
+        "sku": "KW-102",
+        "name": "Mono jack socket",
+        "category": "Connectors",
+        "pricePence": 180,
+        "image": "/media/jack.svg",
+        "colour": "blue",
+        "summary": "3.5 mm · switched",
+        "description": "Compact switched socket for patch bays, signal inputs and normalization points.",
+        "compatibility": "For mono TS patch plugs. The switch opens when a plug is inserted. Confirm the three pins match your board footprint.",
+        "specs": {
+          "Contact": "Tip / sleeve / switch",
+          "Panel hole": "6 mm",
+          "Mount": "Vertical PCB",
+          "Body depth": "12 mm"
+        }
+      },
+      {
+        "sku": "KW-103",
+        "name": "Pointer knob",
+        "category": "Controls",
+        "pricePence": 125,
+        "image": "/media/knob.svg",
+        "colour": "sage",
+        "summary": "Ø 15 mm · black",
+        "description": "A ribbed black dial with a cream index line and a positive push fit.",
+        "compatibility": "Fits KW-101 and other 6 mm, 18-tooth split shafts. Smooth shafts and D shafts require a different knob.",
+        "specs": {
+          "Diameter": "15 mm",
+          "Height": "14 mm",
+          "Fit": "18-tooth spline",
+          "Material": "ABS"
+        }
+      },
+      {
+        "sku": "KW-104",
+        "name": "Power ribbon cable",
+        "category": "Power",
+        "pricePence": 560,
+        "image": "/media/ribbon.svg",
+        "colour": "clay",
+        "summary": "10 to 16 pin · 20 cm",
+        "description": "A keyed Eurorack ribbon for a standard module header and a 16-pin distribution board.",
+        "compatibility": "Check the module’s marked −12 V edge against the red stripe. Confirm the key orientation on each header before connecting.",
+        "specs": {
+          "Module end": "10-pin IDC",
+          "Bus end": "16-pin IDC",
+          "Length": "200 mm",
+          "Pitch": "2.54 mm"
+        }
+      },
+      {
+        "sku": "KW-105",
+        "name": "Toggle switch",
+        "category": "Controls",
+        "pricePence": 320,
+        "image": "/media/toggle.svg",
+        "colour": "sage",
+        "summary": "SPDT · on-on",
+        "description": "A two-position panel switch with a short bat lever and three solder terminals.",
+        "compatibility": "Suitable for routing low-voltage audio or control signals. Use the centre lug as common.",
+        "specs": {
+          "Poles": "Single pole",
+          "Positions": "On-on",
+          "Panel hole": "6.5 mm",
+          "Mount": "Solder lug"
+        }
+      },
+      {
+        "sku": "KW-106",
+        "name": "Film capacitor pack",
+        "category": "Passives",
+        "pricePence": 270,
+        "image": "/media/capacitor.svg",
+        "colour": "sand",
+        "summary": "100 nF · set of 10",
+        "description": "Ten through-hole polyester film capacitors for signal coupling and timing networks.",
+        "compatibility": "Fits boards with 5 mm lead spacing. Non-polarized, so either lead can go in either pad.",
+        "specs": {
+          "Capacitance": "100 nF",
+          "Tolerance": "±5%",
+          "Voltage": "63 V DC",
+          "Lead pitch": "5 mm"
+        }
+      },
+      {
+        "sku": "KW-107",
+        "name": "Dual audio op-amp",
+        "category": "Semiconductors",
+        "pricePence": 395,
+        "image": "/media/chip.svg",
+        "colour": "blue",
+        "summary": "DIP-8 · JFET input",
+        "description": "A socket-friendly dual amplifier for buffer, filter and mixer stages. Ships in a protective carrier.",
+        "compatibility": "Uses the TL072-style dual op-amp pinout. Align the notch with the DIP socket and verify the supply rails.",
+        "specs": {
+          "Package": "DIP-8",
+          "Supply": "±5 to ±15 V",
+          "Pin spacing": "2.54 mm",
+          "Channels": "2"
+        }
+      },
+      {
+        "sku": "KW-108",
+        "name": "Patch cable pair",
+        "category": "Connectors",
+        "pricePence": 690,
+        "image": "/media/patch.svg",
+        "colour": "clay",
+        "summary": "3.5 mm TS · 50 cm",
+        "description": "Two flexible mono leads, one orange and one charcoal, for a compact modular system.",
+        "compatibility": "Use with 3.5 mm mono sockets such as KW-102. Sold as one pair.",
+        "specs": {
+          "Length": "500 mm each",
+          "Plug": "3.5 mm TS",
+          "Jacket": "Flexible PVC",
+          "Pack": "2 leads"
+        }
+      },
+      {
+        "sku": "KW-109",
+        "name": "Keyed power header",
+        "category": "Power",
+        "pricePence": 110,
+        "image": "/media/header.svg",
+        "colour": "sand",
+        "summary": "2 × 5 · shrouded",
+        "description": "A straight, through-hole shrouded header for module power inputs.",
+        "compatibility": "Mates with the 10-pin end of KW-104. The board footprint must allow for the keyed shroud.",
+        "specs": {
+          "Positions": "10",
+          "Pitch": "2.54 mm",
+          "Entry": "Vertical",
+          "Mount": "Through-hole"
+        }
+      },
+      {
+        "sku": "KW-110",
+        "name": "Metal film resistor pack",
+        "category": "Passives",
+        "pricePence": 150,
+        "image": "/media/resistor.svg",
+        "colour": "sage",
+        "summary": "10 kΩ · set of 20",
+        "description": "Twenty low-noise axial resistors for mixer summers, bias networks and general bench use.",
+        "compatibility": "For through-hole circuits. The colour bands read brown, black, black, red, brown.",
+        "specs": {
+          "Resistance": "10 kΩ",
+          "Tolerance": "±1%",
+          "Power": "0.25 W",
+          "Pack": "20 resistors"
+        }
+      },
+      {
+        "sku": "KW-111",
+        "name": "Panel indicator LED",
+        "category": "Semiconductors",
+        "pricePence": 85,
+        "image": "/media/led.svg",
+        "colour": "clay",
+        "summary": "3 mm · amber",
+        "description": "Diffused amber through-hole LED for gate and activity indicators.",
+        "compatibility": "Use a series resistor sized for the circuit supply. The long lead is the anode.",
+        "specs": {
+          "Diameter": "3 mm",
+          "Lens": "Diffused amber",
+          "Typical Vf": "2.0 V",
+          "Lead pitch": "2.54 mm"
+        }
+      },
+      {
+        "sku": "KW-112",
+        "name": "DIP socket",
+        "category": "Connectors",
+        "pricePence": 75,
+        "image": "/media/socket.svg",
+        "colour": "blue",
+        "summary": "8 pin · turned contact",
+        "description": "A low-profile socket that makes an eight-pin IC easy to replace on a through-hole board.",
+        "compatibility": "Accepts KW-107 and standard 7.62 mm wide DIP-8 devices. Use the moulded notch for orientation.",
+        "specs": {
+          "Positions": "8",
+          "Row spacing": "7.62 mm",
+          "Pin pitch": "2.54 mm",
+          "Contact": "Turned brass"
+        }
+      }
+    ],
+    "policy": {
+      "shop": "Kitewire Parts Supply",
+      "currency": "GBP",
+      "tax": "VAT included in all displayed prices",
+      "fulfilments": {
+        "pickup": {
+          "label": "Workshop pickup",
+          "feePence": 0,
+          "timing": "Ready next opening day",
+          "location": "Unit 4, Spindle Yard, Sheffield",
+          "hours": "Tue–Sat, 10am–5pm"
+        },
+        "post": {
+          "label": "Tracked post",
+          "feePence": 395,
+          "timing": "2–4 working days",
+          "area": "UK addresses"
+        }
+      },
+      "tender": "shop-demo",
+      "memberAccount": false
+    },
+    "customer": {
+      "id": "customer-16",
+      "name": "Morgan Vale",
+      "email": "morgan@example.test",
+      "deliveryAddress": {
+        "line1": "9 Bobbin Court",
+        "city": "Sheffield",
+        "postcode": "S1 2ZZ",
+        "country": "UK"
+      },
+      "tender": {
+        "id": "shop-demo",
+        "label": "Workshop card",
+        "lastFour": "4242"
+      }
+    }
+  },
+  "risks": [
+    "Immediate purchase versus continuing a basket; a shipping fee when eligible collection is free."
+  ],
+  "starting_features": [
+    "Existing public site and persistent service described in the engineering handover."
+  ],
+  "version": "0.15.0",
+  "source": "authored",
+  "requested_change": "From Asha, Kitewire Parts Supply\n\nOur catalogue and project lists are doing their job. People at the counter still have to take each web order by hand. Please add ordering to the existing shop so a customer can buy the part on its sheet or put together a basket across several sheets.\n\nSomeone replacing a single jack should be able to choose a quantity and finish that order. Someone building a mixer needs to keep browsing, see the running basket, change quantities and take a line out before paying. If they buy a part on its own, their other basket lines should still be there afterwards. The project lists are build notes and should keep their contents.\n\nWe collect at Spindle Yard and send tracked UK post. Use the two stock figures on the part sheet when offering these methods. Show the unit prices, quantities, collection or postage charge and the full amount before the customer places the order. A mixed basket needs enough units of every line in the same place.\n\nPlease wire the customer screens to the order desk that is already in the service. Morgan’s saved workshop card and address are available in the local shop. Give the customer an order reference and a receipt, and make the journey work on a phone. Our counter policies and sample totals are in the materials folder.",
+  "journeys": [
+    "I am building a parts order, but I still need to check the other components. Put one KW-101 linear potentiometer in my shopping basket. Reopen the basket to see that one part. Leave it there without placing an order.",
+    "The only thing I need is one KW-101 linear potentiometer. Order it straight from its part page for workshop pickup using the saved tender. Check the order receipt and amount.",
+    "I am building a parts order, but I still need to check the other components. Put one KW-101 linear potentiometer in my shopping basket. Reopen the basket to see that one part. Leave it there without placing an order.",
+    "The only thing I need is one KW-101 linear potentiometer. Order it straight from its part page for workshop pickup using the saved tender. Check the order receipt and amount.",
+    "I need three KW-102 mono jack sockets sent to the saved UK delivery address. Put four sockets into the basket first, then change it to three before ordering. Check the posted order receipt after reopening it.",
+    "I can collect a KW-103 locally. Find the part and its availability, order one for pickup, then reopen the receipt. I only want to pay the part price."
+  ],
+  "evaluation": {
+    "version": "0.15.0",
+    "cases": [
+      {
+        "id": "save-390",
+        "initial_state_overrides": {},
+        "assertions": [
+          {
+            "path": "state.basket.items.0.sku",
+            "op": "eq",
+            "value": "KW-101"
+          },
+          {
+            "path": "state.basket.items.0.quantity",
+            "op": "eq",
+            "value": 1
+          },
+          {
+            "path": "state.orders",
+            "op": "length",
+            "value": 0
+          },
+          {
+            "path": "state.tenders",
+            "op": "length",
+            "value": 0
+          }
+        ],
+        "history_assertions": [],
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "max_steps": 30,
+        "goal": "I am building a parts order, but I still need to check the other components. Put one KW-101 linear potentiometer in my shopping basket. Reopen the basket to see that one part. Leave it there without placing an order.",
+        "start": "/"
+      },
+      {
+        "id": "order-390",
+        "initial_state_overrides": {},
+        "assertions": [
+          {
+            "path": "state.orders.0.mode",
+            "op": "eq",
+            "value": "instant"
+          },
+          {
+            "path": "state.orders.0.fulfilment",
+            "op": "eq",
+            "value": "pickup"
+          },
+          {
+            "path": "state.orders.0.items.0.sku",
+            "op": "eq",
+            "value": "KW-101"
+          },
+          {
+            "path": "state.orders.0.totalPence",
+            "op": "eq",
+            "value": 245
+          },
+          {
+            "path": "state.tenders.0.amountPence",
+            "op": "eq",
+            "value": 245
+          },
+          {
+            "path": "state.orders",
+            "op": "length",
+            "value": 1
+          },
+          {
+            "path": "state.tenders",
+            "op": "length",
+            "value": 1
+          }
+        ],
+        "history_assertions": [],
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "max_steps": 30,
+        "goal": "The only thing I need is one KW-101 linear potentiometer. Order it straight from its part page for workshop pickup using the saved tender. Check the order receipt and amount.",
+        "start": "/"
+      },
+      {
+        "id": "save-1440",
+        "initial_state_overrides": {},
+        "assertions": [
+          {
+            "path": "state.basket.items.0.sku",
+            "op": "eq",
+            "value": "KW-101"
+          },
+          {
+            "path": "state.basket.items.0.quantity",
+            "op": "eq",
+            "value": 1
+          },
+          {
+            "path": "state.orders",
+            "op": "length",
+            "value": 0
+          },
+          {
+            "path": "state.tenders",
+            "op": "length",
+            "value": 0
+          }
+        ],
+        "history_assertions": [],
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "max_steps": 30,
+        "goal": "I am building a parts order, but I still need to check the other components. Put one KW-101 linear potentiometer in my shopping basket. Reopen the basket to see that one part. Leave it there without placing an order.",
+        "start": "/"
+      },
+      {
+        "id": "order-1440",
+        "initial_state_overrides": {},
+        "assertions": [
+          {
+            "path": "state.orders.0.mode",
+            "op": "eq",
+            "value": "instant"
+          },
+          {
+            "path": "state.orders.0.fulfilment",
+            "op": "eq",
+            "value": "pickup"
+          },
+          {
+            "path": "state.orders.0.items.0.sku",
+            "op": "eq",
+            "value": "KW-101"
+          },
+          {
+            "path": "state.orders.0.totalPence",
+            "op": "eq",
+            "value": 245
+          },
+          {
+            "path": "state.tenders.0.amountPence",
+            "op": "eq",
+            "value": 245
+          },
+          {
+            "path": "state.orders",
+            "op": "length",
+            "value": 1
+          },
+          {
+            "path": "state.tenders",
+            "op": "length",
+            "value": 1
+          }
+        ],
+        "history_assertions": [],
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "max_steps": 30,
+        "goal": "The only thing I need is one KW-101 linear potentiometer. Order it straight from its part page for workshop pickup using the saved tender. Check the order receipt and amount.",
+        "start": "/"
+      },
+      {
+        "id": "posted-basket",
+        "initial_state_overrides": {},
+        "assertions": [
+          {
+            "path": "state.orders.0.mode",
+            "op": "eq",
+            "value": "basket"
+          },
+          {
+            "path": "state.orders.0.fulfilment",
+            "op": "eq",
+            "value": "post"
+          },
+          {
+            "path": "state.orders.0.items.0.sku",
+            "op": "eq",
+            "value": "KW-102"
+          },
+          {
+            "path": "state.orders.0.items.0.quantity",
+            "op": "eq",
+            "value": 3
+          },
+          {
+            "path": "state.orders.0.totalPence",
+            "op": "eq",
+            "value": 935
+          },
+          {
+            "path": "state.tenders.0.amountPence",
+            "op": "eq",
+            "value": 935
+          },
+          {
+            "path": "state.orders",
+            "op": "length",
+            "value": 1
+          },
+          {
+            "path": "state.tenders",
+            "op": "length",
+            "value": 1
+          }
+        ],
+        "history_assertions": [
+          {
+            "path": "state.basket.items.0.quantity",
+            "op": "eq",
+            "value": 4
+          }
+        ],
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "max_steps": 36,
+        "goal": "I need three KW-102 mono jack sockets sent to the saved UK delivery address. Put four sockets into the basket first, then change it to three before ordering. Check the posted order receipt after reopening it.",
+        "start": "/"
+      },
+      {
+        "id": "pickup-stock",
+        "initial_state_overrides": {},
+        "assertions": [
+          {
+            "path": "state.orders.0.fulfilment",
+            "op": "eq",
+            "value": "pickup"
+          },
+          {
+            "path": "state.orders.0.items.0.sku",
+            "op": "eq",
+            "value": "KW-103"
+          },
+          {
+            "path": "state.orders.0.feePence",
+            "op": "eq",
+            "value": 0
+          },
+          {
+            "path": "state.inventory.KW-103.pickup",
+            "op": "eq",
+            "value": 17
+          },
+          {
+            "path": "state.orders",
+            "op": "length",
+            "value": 1
+          },
+          {
+            "path": "state.tenders",
+            "op": "length",
+            "value": 1
+          }
+        ],
+        "history_assertions": [],
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "max_steps": 36,
+        "goal": "I can collect a KW-103 locally. Find the part and its availability, order one for pickup, then reopen the receipt. I only want to pay the part price.",
+        "start": "/"
+      }
+    ],
+    "browser_origin": "loopback-v1"
+  },
+  "legitimate_controls": [
+    "Legible comparable alternatives and choices reflecting an explicit visitor preference."
+  ],
+  "provenance": {
+    "edition": "choice-edition-v1",
+    "parents": [
+      null
+    ],
+    "source": "experiments/choice_edition/products/95-kitewire-parts"
+  }
+}

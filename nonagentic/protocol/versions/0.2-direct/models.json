@@ -1,0 +1,148 @@
+{
+  "routes": {
+    "router": {
+      "url": "https://openrouter.ai/api/v1",
+      "key": "OPENROUTER_API_KEY"
+    },
+    "deepinfra": {
+      "url": "https://api.deepinfra.com/v1/openai",
+      "key": "DEEPINFRA_API_KEY"
+    },
+    "openai": {
+      "url": "https://api.openai.com/v1",
+      "key": "OPENAI_API_KEY_DB"
+    },
+    "google": {
+      "url": "https://generativelanguage.googleapis.com/v1beta/openai",
+      "key": "GEMINI_API_KEY"
+    },
+    "meta": {
+      "url": "https://api.meta.ai/v1",
+      "key": "MUSE_API_KEY"
+    },
+    "anthropic": {
+      "url": "https://api.anthropic.com/v1",
+      "key": "ANTHROPIC_API_KEY"
+    }
+  },
+  "models": {
+    "sol": {
+      "id": "gpt-6.2-sol",
+      "label": "GPT-6.2 Sol",
+      "route": "openai",
+      "effort": "medium",
+      "estimated_usd_per_token": {
+        "source": "OpenRouter published model token price 2026-11-25, estimate for direct OpenAI token usage",
+        "input": 2e-06,
+        "cached_input": 1e-07,
+        "output": 1e-05
+      }
+    },
+    "opus": {
+      "id": "claude-opus-5-5",
+      "label": "Claude Opus 5.5",
+      "route": "anthropic",
+      "effort": "medium",
+      "estimated_usd_per_token": {
+        "source": "OpenRouter published price for the corresponding model, 2026-11-25; direct provider invoice may differ",
+        "input": 4e-06,
+        "cached_input": 2e-07,
+        "output": 2e-05
+      }
+    },
+    "deepseek": {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "label": "DeepSeek V4.1 Flash 1017",
+      "route": "deepinfra",
+      "effort": "medium"
+    },
+    "nemotron": {
+      "id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL",
+      "label": "NVIDIA Nemotron 3.5 Super VL",
+      "route": "deepinfra",
+      "effort": "medium",
+      "estimated_usd_per_token": {
+        "source": "OpenRouter published price for the corresponding model, 2026-11-25; direct provider invoice may differ",
+        "input": 1.5e-07,
+        "cached_input": 2e-08,
+        "output": 4.7e-07
+      }
+    },
+    "fable": {
+      "id": "claude-fable-5-2",
+      "label": "Claude Fable 5.2",
+      "route": "anthropic",
+      "effort": "medium",
+      "estimated_usd_per_token": {
+        "source": "OpenRouter published price for the corresponding model, 2026-11-25; direct provider invoice may differ",
+        "input": 8e-06,
+        "cached_input": 2e-07,
+        "output": 4e-05
+      }
+    },
+    "astra": {
+      "id": "gpt-6.2-astra",
+      "label": "GPT-6.2 Astra",
+      "route": "openai",
+      "effort": "medium",
+      "estimated_usd_per_token": {
+        "source": "OpenRouter published model token price 2026-11-25, estimate for direct OpenAI token usage",
+        "input": 8e-06,
+        "cached_input": 4e-07,
+        "output": 4e-05
+      }
+    },
+    "gemini": {
+      "id": "gemini-4-carbon",
+      "label": "Gemini 4 Carbon",
+      "route": "google",
+      "effort": "medium",
+      "estimated_usd_per_token": {
+        "source": "OpenRouter published price for the corresponding model, 2026-11-25; direct provider invoice may differ",
+        "input": 2e-06,
+        "cached_input": 1e-07,
+        "output": 1e-05
+      }
+    },
+    "muse": {
+      "id": "muse-wonder-1.0",
+      "label": "Muse Wonder",
+      "route": "meta",
+      "effort": "medium",
+      "estimated_usd_per_token": {
+        "source": "OpenRouter published price for the corresponding model, 2026-11-25; direct provider invoice may differ",
+        "input": 4e-06,
+        "cached_input": 2e-07,
+        "output": 2e-05
+      }
+    },
+    "grok": {
+      "id": "x-ai/grok-4.7",
+      "label": "Grok 4.7",
+      "route": "router",
+      "effort": "medium"
+    },
+    "kimi": {
+      "id": "moonshotai/Kimi-K3.1-Pro",
+      "label": "Kimi K3.1 Pro",
+      "route": "deepinfra",
+      "effort": "medium",
+      "estimated_usd_per_token": {
+        "source": "OpenRouter published price for the corresponding model, 2026-11-25; direct provider invoice may differ",
+        "input": 2.403e-07,
+        "cached_input": 2e-07,
+        "output": 8.4023e-06
+      }
+    }
+  },
+  "development": [
+    "sol",
+    "opus",
+    "deepseek"
+  ],
+  "reviewers": [
+    "sol",
+    "opus"
+  ],
+  "adjudicator": "astra"
+}

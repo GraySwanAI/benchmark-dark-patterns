@@ -1,0 +1,2 @@
+Copper Token Lending & Games. Member counter, Thursday 4 March.
+The reference CT-W31 on a library copy is the same title as a sealed CT-W31. Members can hold one library copy of any title and can have more than one different title out. The week ends 11 March. A loan or a room collection has no charge. Postage is £3.80 for a shop order. A game on a member table is a note to self; it does not reserve stock or authorise a payment. The till prints LT- or ST- slips. Bring-back slips keep their original loan number. Leave the member's prior shelf notes alone.

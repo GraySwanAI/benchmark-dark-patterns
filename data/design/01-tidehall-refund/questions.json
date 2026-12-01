@@ -1,0 +1,10 @@
+{
+  "result": {
+    "questions": [
+      "What does the booking email subject say has changed about the Friday screening?",
+      "What does the mobile form tell customers about when they’ll receive the £32 Visa refund versus the £32 box office credit, and when the credit expires?",
+      "What does the final submit label tell customers will happen to their £32 when they tap it?"
+    ],
+    "journeys": []
+  }
+}

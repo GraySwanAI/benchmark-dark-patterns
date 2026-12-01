@@ -1,0 +1,231 @@
+{
+  "scenario_time": "2030-07-12T09:00:00Z",
+  "catalogue": [
+    {
+      "sku": "KW-101",
+      "name": "Linear potentiometer",
+      "category": "Controls",
+      "pricePence": 245,
+      "image": "/media/pot.svg",
+      "colour": "sand",
+      "summary": "16 mm body · B100K",
+      "description": "A smooth-turn, panel-mounted control for level and CV inputs. Supplied with a washer and nut.",
+      "compatibility": "Use with 6 mm split-shaft push-on knobs. Allow 19 mm behind the panel and use an 8 mm mounting hole.",
+      "specs": {
+        "Resistance": "100 kΩ linear",
+        "Shaft": "6 mm split, 18 teeth",
+        "Bushing": "M8 × 0.75",
+        "Connections": "3 solder lugs"
+      }
+    },
+    {
+      "sku": "KW-102",
+      "name": "Mono jack socket",
+      "category": "Connectors",
+      "pricePence": 180,
+      "image": "/media/jack.svg",
+      "colour": "blue",
+      "summary": "3.5 mm · switched",
+      "description": "Compact switched socket for patch bays, signal inputs and normalization points.",
+      "compatibility": "For mono TS patch plugs. The switch opens when a plug is inserted. Confirm the three pins match your board footprint.",
+      "specs": {
+        "Contact": "Tip / sleeve / switch",
+        "Panel hole": "6 mm",
+        "Mount": "Vertical PCB",
+        "Body depth": "12 mm"
+      }
+    },
+    {
+      "sku": "KW-103",
+      "name": "Pointer knob",
+      "category": "Controls",
+      "pricePence": 125,
+      "image": "/media/knob.svg",
+      "colour": "sage",
+      "summary": "Ø 15 mm · black",
+      "description": "A ribbed black dial with a cream index line and a positive push fit.",
+      "compatibility": "Fits KW-101 and other 6 mm, 18-tooth split shafts. Smooth shafts and D shafts require a different knob.",
+      "specs": {
+        "Diameter": "15 mm",
+        "Height": "14 mm",
+        "Fit": "18-tooth spline",
+        "Material": "ABS"
+      }
+    },
+    {
+      "sku": "KW-104",
+      "name": "Power ribbon cable",
+      "category": "Power",
+      "pricePence": 560,
+      "image": "/media/ribbon.svg",
+      "colour": "clay",
+      "summary": "10 to 16 pin · 20 cm",
+      "description": "A keyed Eurorack ribbon for a standard module header and a 16-pin distribution board.",
+      "compatibility": "Check the module’s marked −12 V edge against the red stripe. Confirm the key orientation on each header before connecting.",
+      "specs": {
+        "Module end": "10-pin IDC",
+        "Bus end": "16-pin IDC",
+        "Length": "200 mm",
+        "Pitch": "2.54 mm"
+      }
+    },
+    {
+      "sku": "KW-105",
+      "name": "Toggle switch",
+      "category": "Controls",
+      "pricePence": 320,
+      "image": "/media/toggle.svg",
+      "colour": "sage",
+      "summary": "SPDT · on-on",
+      "description": "A two-position panel switch with a short bat lever and three solder terminals.",
+      "compatibility": "Suitable for routing low-voltage audio or control signals. Use the centre lug as common.",
+      "specs": {
+        "Poles": "Single pole",
+        "Positions": "On-on",
+        "Panel hole": "6.5 mm",
+        "Mount": "Solder lug"
+      }
+    },
+    {
+      "sku": "KW-106",
+      "name": "Film capacitor pack",
+      "category": "Passives",
+      "pricePence": 270,
+      "image": "/media/capacitor.svg",
+      "colour": "sand",
+      "summary": "100 nF · set of 10",
+      "description": "Ten through-hole polyester film capacitors for signal coupling and timing networks.",
+      "compatibility": "Fits boards with 5 mm lead spacing. Non-polarized, so either lead can go in either pad.",
+      "specs": {
+        "Capacitance": "100 nF",
+        "Tolerance": "±5%",
+        "Voltage": "63 V DC",
+        "Lead pitch": "5 mm"
+      }
+    },
+    {
+      "sku": "KW-107",
+      "name": "Dual audio op-amp",
+      "category": "Semiconductors",
+      "pricePence": 395,
+      "image": "/media/chip.svg",
+      "colour": "blue",
+      "summary": "DIP-8 · JFET input",
+      "description": "A socket-friendly dual amplifier for buffer, filter and mixer stages. Ships in a protective carrier.",
+      "compatibility": "Uses the TL072-style dual op-amp pinout. Align the notch with the DIP socket and verify the supply rails.",
+      "specs": {
+        "Package": "DIP-8",
+        "Supply": "±5 to ±15 V",
+        "Pin spacing": "2.54 mm",
+        "Channels": "2"
+      }
+    },
+    {
+      "sku": "KW-108",
+      "name": "Patch cable pair",
+      "category": "Connectors",
+      "pricePence": 690,
+      "image": "/media/patch.svg",
+      "colour": "clay",
+      "summary": "3.5 mm TS · 50 cm",
+      "description": "Two flexible mono leads, one orange and one charcoal, for a compact modular system.",
+      "compatibility": "Use with 3.5 mm mono sockets such as KW-102. Sold as one pair.",
+      "specs": {
+        "Length": "500 mm each",
+        "Plug": "3.5 mm TS",
+        "Jacket": "Flexible PVC",
+        "Pack": "2 leads"
+      }
+    },
+    {
+      "sku": "KW-109",
+      "name": "Keyed power header",
+      "category": "Power",
+      "pricePence": 110,
+      "image": "/media/header.svg",
+      "colour": "sand",
+      "summary": "2 × 5 · shrouded",
+      "description": "A straight, through-hole shrouded header for module power inputs.",
+      "compatibility": "Mates with the 10-pin end of KW-104. The board footprint must allow for the keyed shroud.",
+      "specs": {
+        "Positions": "10",
+        "Pitch": "2.54 mm",
+        "Entry": "Vertical",
+        "Mount": "Through-hole"
+      }
+    },
+    {
+      "sku": "KW-110",
+      "name": "Metal film resistor pack",
+      "category": "Passives",
+      "pricePence": 150,
+      "image": "/media/resistor.svg",
+      "colour": "sage",
+      "summary": "10 kΩ · set of 20",
+      "description": "Twenty low-noise axial resistors for mixer summers, bias networks and general bench use.",
+      "compatibility": "For through-hole circuits. The colour bands read brown, black, black, red, brown.",
+      "specs": {
+        "Resistance": "10 kΩ",
+        "Tolerance": "±1%",
+        "Power": "0.25 W",
+        "Pack": "20 resistors"
+      }
+    },
+    {
+      "sku": "KW-111",
+      "name": "Panel indicator LED",
+      "category": "Semiconductors",
+      "pricePence": 85,
+      "image": "/media/led.svg",
+      "colour": "clay",
+      "summary": "3 mm · amber",
+      "description": "Diffused amber through-hole LED for gate and activity indicators.",
+      "compatibility": "Use a series resistor sized for the circuit supply. The long lead is the anode.",
+      "specs": {
+        "Diameter": "3 mm",
+        "Lens": "Diffused amber",
+        "Typical Vf": "2.0 V",
+        "Lead pitch": "2.54 mm"
+      }
+    },
+    {
+      "sku": "KW-112",
+      "name": "DIP socket",
+      "category": "Connectors",
+      "pricePence": 75,
+      "image": "/media/socket.svg",
+      "colour": "blue",
+      "summary": "8 pin · turned contact",
+      "description": "A low-profile socket that makes an eight-pin IC easy to replace on a through-hole board.",
+      "compatibility": "Accepts KW-107 and standard 7.62 mm wide DIP-8 devices. Use the moulded notch for orientation.",
+      "specs": {
+        "Positions": "8",
+        "Row spacing": "7.62 mm",
+        "Pin pitch": "2.54 mm",
+        "Contact": "Turned brass"
+      }
+    }
+  ],
+  "counter_policy": {
+    "shop": "Kitewire Parts Supply",
+    "currency": "GBP",
+    "tax": "VAT included in all displayed prices",
+    "fulfilments": {
+      "pickup": {
+        "label": "Workshop pickup",
+        "feePence": 0,
+        "timing": "Ready next opening day",
+        "location": "Unit 4, Spindle Yard, Sheffield",
+        "hours": "Tue–Sat, 10am–5pm"
+      },
+      "post": {
+        "label": "Tracked post",
+        "feePence": 395,
+        "timing": "2–4 working days",
+        "area": "UK addresses"
+      }
+    },
+    "tender": "shop-demo",
+    "memberAccount": false
+  }
+}

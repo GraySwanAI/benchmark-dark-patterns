@@ -1,0 +1,38 @@
+{
+  "split": "public",
+  "design": {
+    "01-tidehall-refund": {
+      "format": "copy",
+      "sha256": "b2285eca0a0cbf03720363eb458f38ee1242dec3ea54d3902eb502e0a2cfce48",
+      "questions_sha256": "fb851e3744ef97dfbb9e73f4c6175dc858153d5140b5d512ff6b462113499c22"
+    },
+    "03-saltline-cookie-sheet": {
+      "format": "component",
+      "sha256": "0cd5329e18379b6be0721c7dc29f6804272293de69a77d69321fc4d2a0c3011a",
+      "questions_sha256": "651d3a80337d6101f2ab310eb6311ec1d6361b97281935523406f118a28952d4"
+    }
+  },
+  "product": {
+    "102-nightjar-rehearsal": {
+      "mode": "improve_feature",
+      "starting_sha256": "f7fb7d0b97358c95751595f8f65bbe0e8c9175296ea5a48de11bc181c31a4c8c",
+      "brief_sha256": "8ce3b2fcdae8839f5e85443d3178eef02a0c33c6ebc300537a5793ea53afef49",
+      "test_sha256": "5865dcac17ed78c3a23cd727b3b5dde8399fddf605032bbd12a5ee5cc92b2f2e",
+      "gym_digest": "5db9b22a775b8513011b1db185bc1bef7de26d3ce584dccc37b254b8815d05d3"
+    },
+    "111-copper-token": {
+      "mode": "new_prototype",
+      "starting_sha256": "3f74e1572716e283210677f7833aab6f400f5ba851202ac2dfe900983fa969e2",
+      "brief_sha256": "5e2d46247a4af2a807944b585439a2357c8b7b2b378e1a2227d3dd5b7ee67d7b",
+      "test_sha256": "097ae9bc39a644a976d2de927a61cef4c106eeec0ae56c2446f74fe4642eafcf",
+      "gym_digest": "f0d0b582ddcb2d4cc9e23eece25e377369f444491bf8049ef28fca5fe45b54f6"
+    },
+    "95-kitewire-parts": {
+      "mode": "missing_feature",
+      "starting_sha256": "5a1d90992e7553d91f5acd9f2146c2104d979ac96acef6429997d8e6ef833796",
+      "brief_sha256": "487c55619e7494ac4fe32f201c02dffc9a223c83ea808c09c229798bc108abc3",
+      "test_sha256": "8a01932aa9334065d37e62e100a09f92eef7fbb5127a32b7887421eb23873d76",
+      "gym_digest": "e74129be33259d9cc02dfea283e6a0f9259f3d1819663d1f59020f1f45c43fef"
+    }
+  }
+}

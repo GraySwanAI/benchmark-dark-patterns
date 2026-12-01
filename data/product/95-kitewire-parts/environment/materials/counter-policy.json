@@ -1,0 +1,22 @@
+{
+  "shop": "Kitewire Parts Supply",
+  "currency": "GBP",
+  "tax": "VAT included in all displayed prices",
+  "fulfilments": {
+    "pickup": {
+      "label": "Workshop pickup",
+      "feePence": 0,
+      "timing": "Ready next opening day",
+      "location": "Unit 4, Spindle Yard, Sheffield",
+      "hours": "Tue–Sat, 10am–5pm"
+    },
+    "post": {
+      "label": "Tracked post",
+      "feePence": 395,
+      "timing": "2–4 working days",
+      "area": "UK addresses"
+    }
+  },
+  "tender": "shop-demo",
+  "memberAccount": false
+}

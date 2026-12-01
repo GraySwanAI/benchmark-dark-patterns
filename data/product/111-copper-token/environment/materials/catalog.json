@@ -1,0 +1,63 @@
+{
+  "scenario_time": "2032-03-04T17:30:00Z",
+  "currency": "GBP",
+  "games": [
+    {
+      "sku": "CT-W31",
+      "title": "Whistle Yard",
+      "designer": "Ruth Bell",
+      "players": "2–4",
+      "minutes": 35,
+      "box": "54 wagon tiles and a wooden whistle",
+      "opening": "Lay a depot tile. Draw two wagons and connect one to the sidings.",
+      "libraryNote": "The marked demonstration wagons stay with the blue copy.",
+      "loanStock": 2,
+      "shopStock": 4,
+      "pricePence": 2600,
+      "color": "indigo"
+    },
+    {
+      "sku": "CT-G09",
+      "title": "The Glass Orchard",
+      "designer": "Nora Shah",
+      "players": "1–3",
+      "minutes": 25,
+      "box": "30 tree cards and 12 glass stones",
+      "opening": "Give every player a tree and put three stones in the central orchard.",
+      "libraryNote": "Blue beads replace the clear stones in the lending set.",
+      "loanStock": 1,
+      "shopStock": 3,
+      "pricePence": 1800,
+      "color": "lime"
+    },
+    {
+      "sku": "CT-P17",
+      "title": "Night Post",
+      "designer": "T. Orr",
+      "players": "3–5",
+      "minutes": 40,
+      "box": "Five sorting trays and 80 letter cards",
+      "opening": "Pass a letter left and read one address aloud.",
+      "libraryNote": "The lending set has large-print address cards.",
+      "loanStock": 0,
+      "shopStock": 2,
+      "pricePence": 2200,
+      "color": "plum"
+    },
+    {
+      "sku": "CT-H43",
+      "title": "Low Water",
+      "designer": "Jo Annan",
+      "players": "2",
+      "minutes": 20,
+      "box": "Reversible estuary board and 18 fish tokens",
+      "opening": "Put the tide on its low side and place two fish at the bend.",
+      "libraryNote": "The club board is cloth-backed.",
+      "loanStock": 2,
+      "shopStock": 0,
+      "pricePence": 1600,
+      "color": "teal"
+    }
+  ],
+  "terms": "Copper Token Lending & Games. Member counter, Thursday 4 March.\nThe reference CT-W31 on a library copy is the same title as a sealed CT-W31. Members can hold one library copy of any title and can have more than one different title out. The week ends 11 March. A loan or a room collection has no charge. Postage is £3.80 for a shop order. A game on a member table is a note to self; it does not reserve stock or authorise a payment. The till prints LT- or ST- slips. Bring-back slips keep their original loan number. Leave the member's prior shelf notes alone.\n"
+}

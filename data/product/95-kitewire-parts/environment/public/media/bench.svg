@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 230" fill="none">
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" stroke="#9eb09d" stroke-width=".5" opacity=".28"/></pattern><pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(27)"><path d="M0 0v5" stroke="#a2ae96" stroke-width="1"/></pattern></defs>
+<rect width="440" height="230" fill="url(#grid)"/>
+<g stroke="#d9ddbb" stroke-width="1.5" stroke-linejoin="round">
+<g transform="translate(82 -8) rotate(-30 120 120)">
+<path d="M59 131v33q4 16 53 16t52-16v-33" fill="#354d41"/><path d="M59 147v16q4 16 53 16t52-16v-17q-5 17-52 18t-53-17" fill="url(#hatch)"/>
+<ellipse cx="111" cy="132" rx="53" ry="17" fill="#51604e"/><ellipse cx="111" cy="130" rx="48" ry="13"/>
+<g fill="#4b5d4e"><path d="m70 167-1 23 8 7 7-5v-19Z"/><path d="m97 178 1 25 8 7 7-7-1-24Z"/><path d="m130 178 4 22 7 5 6-8-3-23Z"/></g>
+<ellipse cx="77" cy="189" rx="2" ry="3"/><ellipse cx="106" cy="201" rx="2" ry="3"/><ellipse cx="141" cy="195" rx="2" ry="3"/>
+<path d="M90 113v18q16 10 43 0v-18" fill="#4c604d"/><ellipse cx="111" cy="113" rx="21" ry="7"/>
+<path d="M90 115q22 12 43-1m-43 5q22 12 43-1m-43 5q22 12 43-1m-43 5q22 12 43-1"/>
+<path d="M97 73v39q12 9 28 0V73" fill="#566953"/><ellipse cx="111" cy="72" rx="14" ry="5" fill="#89917a"/>
+<path d="M101 76v35m4-34v36m5-35v36m5-36v35m5-37v35m-17-39 16 2"/>
+<path d="m84 54 9-8 28-2 17 7 1 7-11 7-25 3-18-8Z" fill="#415846"/><path d="m84 54 19 8 25-3 10-8m-35 11v6m25-9v5"/><ellipse cx="112" cy="53" rx="14" ry="5"/>
+<ellipse cx="111" cy="27" rx="23" ry="7" fill="#526450"/><ellipse cx="111" cy="26" rx="12" ry="3.5"/><path d="M88 27v3a23 7 0 0 0 46 0v-3"/>
+</g>
+<path d="M67 79h45l15 9m105 12 25-18h73m-131 88 37 16h72" stroke="#dd8f64" stroke-width="1"/><g fill="#e08f66" stroke="none"><circle cx="126" cy="88" r="2.5"/><circle cx="232" cy="100" r="2.5"/><circle cx="199" cy="170" r="2.5"/></g>
+<path d="M7 14h9m-4.5-4.5v9m405 189h9m-4.5-4.5v9" stroke-width="1"/>
+</g><g fill="#dadfc4" font-family="monospace" font-size="9" letter-spacing="1"><text x="26" y="74">M8 NUT</text><text x="263" y="76">6 MM SPLINE</text><text x="246" y="181">SOLDER LUG</text></g></svg>

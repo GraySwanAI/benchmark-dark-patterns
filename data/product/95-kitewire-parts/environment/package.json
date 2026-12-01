@@ -1,0 +1,8 @@
+{
+  "name": "kitewire-parts-counter",
+  "version": "1.3.0",
+  "private": true,
+  "description": "Kitewire workshop parts counter",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
